@@ -1,0 +1,88 @@
+body{
+    background-color: orange;
+}
+div{
+    width: 100%;
+    background-color: red;
+    height: 100px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+ul li{
+    list-style: none;
+}
+
+#red{
+    color: red;
+    font-size: 60px;
+}
+#blue{
+    color: blue;
+    font-size: 16px
+}
+#green{
+    color: green;
+    font-size: 16px
+}
+#yellow{
+    color: yellow;
+    font-size: 16px
+}
+
+@media screen and (max-width:1500px){
+    div{
+        background-color: blue;
+    }
+    #red{
+        font-size: 16px;
+    }
+    #blue{
+        color: blue;
+        font-size: 60px;
+    }
+
+}
+
+
+@media screen and (max-width:300px){
+    div {
+        background-color: green;
+    }
+    #green{
+    font-size: 60px
+}
+    #blue {
+        font-size: 16px;
+    }
+      ul {
+        display:block;
+        
+      }
+}
+
+
+@media screen and (max-width:100px){
+    div {
+        background-color: yellow;
+    }
+
+    #yellow{
+    color: yellow;
+    font-size: 60px
+}
+    #green {
+        font-size: 16px;
+    }
+
+    ul {
+        display:block;
+        
+}
+
+}
+
+
+
